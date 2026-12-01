@@ -44,7 +44,7 @@ html {
 body {
   /* Forces the body to span the full height of the viewport */
   min-height: 100vh;
-  margin: 0;
+  margin: 30px;
     /* Start of AI generated code that I wanted but had no idea how to make */
     /* THREE STAR LAYERS + YOUR CORE GRADIENT BACKGROUND */
     background: 
@@ -83,6 +83,11 @@ body {
 
     color: #e9d5ff;
     /* End of AI generated code that I wanted but had no idea how to make */
+
+    font-family: "Unbounded", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
 
     position: relative;
 }
