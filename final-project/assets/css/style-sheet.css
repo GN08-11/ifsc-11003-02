@@ -26,6 +26,11 @@ html {
   padding: 5px;
 }
 
+#phantom-regiment-show .img-right{
+  display: absolute;
+  margin: 0 auto;
+}
+
 .band-button {
   width: fit-content;
   display: block;
@@ -38,6 +43,21 @@ html {
 }
 
 .band-button:hover {
+  background-color: #4b0066;
+}
+
+.sections-button {
+  width: fit-content;
+  display: inline-block;
+  padding: 2px;
+  background-color: #38004a;
+  color: #e9d5ff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.sections-button:hover {
   background-color: #4b0066;
 }
 
